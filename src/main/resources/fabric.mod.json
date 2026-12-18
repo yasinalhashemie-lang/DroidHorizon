@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "droidhorizon",
+  "version": "${version}",
+  "name": "DroidHorizon",
+  "description": "Keeps visited chunks cached on the client so you can see far beyond the real render distance. Built for Android / Zalith.",
+  "authors": ["DroidHorizon"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.droidhorizon.DroidHorizonClient"],
+    "modmenu": ["dev.droidhorizon.DroidHorizonModMenu"]
+  },
+  "mixins": ["droidhorizon.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

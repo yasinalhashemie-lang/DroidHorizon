@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dev.droidhorizon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameOptionsMixin",
+    "ClientChunkManagerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "MinecraftClientMixin",
+    "BackgroundRendererMixin",
+    "BlockEntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
